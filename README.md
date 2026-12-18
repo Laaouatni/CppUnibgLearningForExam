@@ -213,3 +213,24 @@ Nel repository non è presente un file di licenza. Di conseguenza, non è
 definita una licenza aperta per il riutilizzo del codice: chiedere
 all'autore prima di ripubblicare o riutilizzare i sorgenti al di fuori dello
 studio personale.
+
+# pdf dei esami precedenti con soluzioni
+
+<img width="1131" height="1600" alt="31198" src="https://github.com/user-attachments/assets/f8fdf5c0-0e7b-42ac-9607-90cbfeb77c85" />
+<img width="1132" height="1600" alt="31199" src="https://github.com/user-attachments/assets/57ce98eb-854d-4180-ad2c-a2ba644c0b7f" />
+<img width="1132" height="1600" alt="31200" src="https://github.com/user-attachments/assets/cbbbbf06-6c54-479e-bb23-982e5a1574c9" />
+<img width="1132" height="1600" alt="31201" src="https://github.com/user-attachments/assets/2e6da969-0ec3-4add-b42e-36fe959c9981" />
+<img width="1131" height="1600" alt="31202" src="https://github.com/user-attachments/assets/c81300a2-e117-4390-916b-9b8a52818fdb" />
+<img width="1132" height="1600" alt="31203" src="https://github.com/user-attachments/assets/64f54968-ef6d-4df4-86b6-6108fd378e61" />
+<img width="1132" height="1600" alt="31204" src="https://github.com/user-attachments/assets/c64d409a-2c62-41fe-a796-e44c0be10ac8" />
+<img width="1132" height="1600" alt="31204" src="https://github.com/user-attachments/assets/c1f1d784-6fe8-422c-92ca-03a6fedc1bb9" />
+<img width="1132" height="1600" alt="31205" src="https://github.com/user-attachments/assets/8f93b2d6-ea66-4446-8a9a-c0671fb909eb" />
+<img width="1131" height="1600" alt="31206" src="https://github.com/user-attachments/assets/c2044b76-f0d9-4bcf-9675-0b27962a3d14" />
+<img width="1132" height="1600" alt="31207" src="https://github.com/user-attachments/assets/db740c9c-2ac1-43d9-8142-981ea00c8983" />
+<img width="1132" height="1600" alt="31208" src="https://github.com/user-attachments/assets/cede11c9-1354-4d52-b1ee-7bac8a347a38" />
+<img width="1132" height="1600" alt="31209" src="https://github.com/user-attachments/assets/9fadd2f6-415d-482d-883e-0c539962b6e2" />
+<img width="1131" height="1600" alt="31210" src="https://github.com/user-attachments/assets/c99ae51f-3b36-4e0f-aa1c-c77954a491ba" />
+<img width="1132" height="1600" alt="31211" src="https://github.com/user-attachments/assets/95727417-edb3-43f9-9aab-e4cfaf447a1e" />
+<img width="1132" height="1600" alt="31212" src="https://github.com/user-attachments/assets/f8ff3981-358c-40e5-86d5-19461e92f207" />
+<img width="1132" height="1600" alt="31213" src="https://github.com/user-attachments/assets/89cf6efd-ed86-456b-bf5a-4f25df133289" />
+
